@@ -1,0 +1,27 @@
+# Game Information
+# This file contains general information about the game
+
+FEMUD - Fantasy MUD Server
+
+FEMUD is a text-based online role-playing game based on the RPI Engine,
+derived from Shadows of Isildur and DIKU GAMMA.
+
+GAME FEATURES:
+- Rich character development system
+- Complex combat mechanics
+- Extensive crafting system
+- Dynamic world with NPCs
+- Player-driven economy
+- Multiple character races and classes
+- Advanced magic and spell system
+
+TECHNICAL INFORMATION:
+- Multi-port server architecture
+- MySQL database backend
+- Real-time world updates
+- Automatic save system
+- Crash recovery system
+
+For more information, contact the game administrators or visit the game website.
+
+Enjoy your adventure in the world of FEMUD!

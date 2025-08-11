@@ -1,0 +1,37 @@
+# Builder Help Table File
+# This file contains builder-specific help topics
+# Format: keyword1 keyword2 keyword3
+# Help text follows until a line starting with #
+
+BUILDER
+builder
+# Builder commands are available to authorized builders and administrators.
+# These commands allow you to create and modify the game world.
+
+OLC
+olc
+online creation
+# OLC (Online Creation) allows you to create and edit game content while the game is running.
+# This includes rooms, objects, mobiles, and other game elements.
+
+ROOM
+room
+# Room creation and editing commands for builders.
+# Use these commands to create and modify rooms in the game world.
+
+OBJECT
+object
+obj
+# Object creation and editing commands for builders.
+# Use these commands to create and modify objects in the game world.
+
+MOBILE
+mobile
+mob
+# Mobile creation and editing commands for builders.
+# Use these commands to create and modify NPCs and monsters.
+
+ZONE
+zone
+# Zone management commands for builders.
+# Use these commands to manage game zones and their content.

@@ -1,0 +1,7 @@
+Unable to open mobprogs.0: No such file or directory
+Unable to open /home/webhobbit/public_html/who_locs.htmlDEBUG: mysql_store_result returned NULL in show_unread_messages
+Unable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlenv: ‘/usr/bin/mrtg’: No such file or directory
+Unable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlenv: ‘/usr/bin/mrtg’: No such file or directory
+Unable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlenv: ‘/usr/bin/mrtg’: No such file or directory
+Unable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.htmlenv: ‘/usr/bin/mrtg’: No such file or directory
+Unable to open /home/webhobbit/public_html/who_locs.htmlUnable to open /home/webhobbit/public_html/who_locs.html

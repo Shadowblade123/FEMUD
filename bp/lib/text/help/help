@@ -1,0 +1,23 @@
+# General Help Information
+# This file contains general help information for players
+
+Welcome to FEMUD!
+
+This is a text-based online role-playing game where you can:
+- Create and develop your character
+- Explore a vast fantasy world
+- Interact with other players and NPCs
+- Engage in combat and adventure
+- Participate in crafting and trade
+
+BASIC COMMANDS:
+help <topic>     - Get help on a specific topic
+look             - Examine your surroundings
+north/south/east/west - Move in a direction
+inventory        - Check what you're carrying
+score            - View your character's stats
+quit             - Exit the game
+
+For more detailed information, type 'help <command>' for any command.
+
+Enjoy your adventure!

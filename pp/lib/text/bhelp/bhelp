@@ -1,0 +1,25 @@
+# Builder Help Information
+# This file contains help information for builders and administrators
+
+Welcome to the Builder Help System!
+
+As a builder, you have access to special commands that allow you to:
+- Create and modify rooms
+- Design objects and items
+- Create NPCs and monsters
+- Manage game zones
+- Edit game content online
+
+BUILDER COMMANDS:
+olc              - Online creation system
+redit            - Edit rooms
+oedit            - Edit objects
+medit            - Edit mobiles
+zedit            - Edit zones
+rstat            - Room statistics
+ostat            - Object statistics
+mstat            - Mobile statistics
+
+For detailed information on any builder command, type 'bhelp <command>'.
+
+Remember to always test your creations thoroughly before making them available to players!

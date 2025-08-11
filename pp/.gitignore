@@ -1,0 +1,119 @@
+# Compiled object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.x*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# Server executable
+bin/server
+
+# Log files
+logs/
+*.log
+/tmp/rpi_engine_output.*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# WSL specific
+*.exe
+*.EXE
+
+# Configuration files with sensitive data
+*.cnf
+shadows.cnf
+
+# Database files (if any)
+*.db
+*.sqlite
+*.sqlite3
+
+# Player save files (if you want to exclude them)
+lib/save/player/*
+lib/save/objs/*
+lib/save/mobiles/*
+
+# Crash dumps
+crashes/
+*.core
+*.crash
+
+# Build artifacts
+config.log
+config.status
+autom4te.cache/
+aclocal.m4
+configure
+Makefile.in
+
+# MRTG generated files
+*.png
+*.html
+mrtg/
+
+# Web files (if generated)
+public_html/

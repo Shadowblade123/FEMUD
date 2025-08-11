@@ -1,0 +1,783 @@
+newclanname osgi_garrison osgi_keep
+newclanname osgi_keep osgi_garrison
+newclanname osg_garrison eastvanguard
+newclanname 0 kiras_org
+newclanname 0 caera_org
+newclanname harslav operatives
+newclanname wizardstaff wizcafe_staff
+newclanname wizcafe_staff wizcafe_staff
+newclanname test_clan1 test_clan2
+newclanname test_clan2 test_clan1
+newclanname test_clan2 testing
+newclanname 0 test_clan
+newclanname shining-knife mt_blades
+newclanname silvertear mt_jewel
+newclanname 0 steward_supply
+newclanname batt_supply battalions
+newclanname batt_supply battalions
+newclanname tirithguard the
+newclanname the tirithguard
+newclanname tirithguard mt_watch
+newclanname 3 mt_watch
+newclanname mt_watch mt_guard
+newclanname mt_guard minas
+newclanname minas tirithguard
+newclanname burodadawar buroda_dawar
+newclanname buroda_dawar buroda-dawar
+newclanname buroda_dawar rethe1
+newclanname horticulturists apothecaries
+newclanname burkes_backroom burke's
+newclanname khoin_hammer khoin
+newclanname khoins_hammer khoin's
+newclanname horitculturists horticulturists
+newclanname horticulturists horticulturist
+newclanname sarnev_enclave sarnev's
+newclanname sarnev's enclave
+newclanname enclave sarnev_enclave
+newclanname minas tirith
+newclanname silverthorn harlequins
+newclanname rentir_brothers rentir
+newclanname outpost_citizen outpost_citizens
+newclanname mastertad lil_npcs
+newclanname valewatch watchers
+newclanname 8 z8_astirian_wardens
+newclanname z8_astirian_wardens lord
+newclanname luath_keep luath
+newclanname sayid_keep sayid
+newclanname ahmar_askar ahmar
+newclanname ahmar_askar ahmar
+newclanname ahmar_askar the_ahmar_askar
+newclanname ahmar ahmar_aksar
+newclanname eradan_leatherwrights eradan_leatherwright
+newclanname alveena_door alveena
+newclanname alveena alveena_door
+newclanname melchin_epi melchin_epi
+newclanname 0 arkdean_cabal
+newclanname arkdean_cabl arkdean
+newclanname blackmarketdocks black-market
+newclanname spiders ravine
+newclanname snakebite tavern
+newclanname tavern snakebite
+newclanname snakebite wayside_tavern
+newclanname gilded_lily_staff fox_lily_staff
+newclanname gritchen_goods hawkestone_staff
+newclanname hd_wardogs hd_wardogs
+clandef ghashmasonry 0 "Ghash's Masonry" 0 0 0
+clandef abdul-matin 0 "The Abdul Matin" 0 0 0
+clandef abdul-matin-door 0 "Doorkeep of the Abdul Matin" 0 0 0
+clandef abdul_matin 0 "Abdul Matin" 0 0 0
+clandef abominations 0 "Abominations of the Bloodwatch" 0 0 0
+clandef abwatch 1 "Annon Borough Watch" 0 0 0
+clandef ab_rhaja 0 "Ab`Rhaja" 0 0 0
+clandef acsan 0 "Windmill Farm" 0 0 0
+clandef agase_guard 0 "Guardians of Agase" 0 0 0
+clandef aglarina 0 "Aglarina Family" 0 0 0
+clandef aglar_mount 0 "Aglar Mount" 0 0 0
+clandef ahmar_aksar 0 "Ahmar Aksar" 0 0 0
+clandef ahmar_askar 0 "The Ahmar Askar" 0 0 0
+clandef alehouse_brewery 0 "Other Side Alehouse Brewery Staff" 0 0 0
+clandef alehouse_cookery 0 "Other Side Alehouse Cookery & Lodgings Staff" 0 0 0
+clandef alerts 0 "Admin Alerts" 0 0 0
+clandef algarina 0 "The Algarina Family and Attendants" 0 0 0
+clandef alixandria 0 "Carers of Alixandria" 0 0 0
+clandef alsamt_qatil 0 "Alsamt Qatil" 0 0 0
+clandef alveena_door 0 "Alveenas Door" 0 0 0
+clandef amarth_dae 0 "Amarth-Dae" 0 0 0
+clandef amdir_buyer 0 "Amdir Buyer Warehouse" 0 0 0
+clandef amdir_chow 0 "Amdir Chow Hall" 0 0 0
+clandef amdir_enforcer 54 "Amdir Enforcement" 0 0 0
+clandef amdir_settler 0 "Amdir Settler" 0 0 0
+clandef amdir_tavern 0 "Amdir Tavern" 0 0 0
+clandef anhur_stone 0 "Anhur Stoneworks" 0 0 0
+clandef annoncitizen 0 "Citizen of the Annon Borough" 0 0 0
+clandef annonworkers 0 "Annon City Workers" 0 0 0
+clandef anor_blue_mining 0 "Anorien Blue Mining" 0 0 0
+clandef ant_bathouse 0 "Numenorean Bathouse" 0 0 0
+clandef apothecarists 0 "The Fellowship of Apothecarists" 0 0 0
+clandef app_fellow 1 "Fellowship Apprentice" 0 0 0
+clandef ap_leather 0 "Employees of A&P Leather Shop" 0 0 0
+clandef ap_leathers 0 "Employees of A&P Leathers" 0 0 0
+clandef aranin_bandits 0 "House Aranin Moria Bandits" 0 0 0
+clandef arathaen_keep 0 "Caersein Family" 0 0 0
+clandef arenagang 0 "The Arena Gang" 0 0 0
+clandef arenawargs 0 "Morgul Arena Wargs" 0 0 0
+clandef arhzan_npc 0 "Lord Tohrs Minions of Darkness" 0 0 0
+clandef arkdean_cabal 0 "The Arkdean Cabal" 0 0 0
+clandef arlandor_shop 21 "Nethweins Armaments" 0 0 0
+clandef armorers 0 "The Fellowship of Armorers" 0 0 0
+clandef armorsmiths 0 "The Fellowship of Armorsmiths" 0 0 0
+clandef armorsuppliers 0 "Armorsuppliers" 0 0 0
+clandef arnad_lind 0 "The Arnad Lind Company" 0 0 0
+clandef arradoc_watch 3 "The Arradoc Watch" 0 0 0
+clandef arry_npcs 0 "arry_npcs" 0 0 0
+clandef ar_raqis_clothing 0 "The Ar-Raqis Clothing Shop" 0 0 0
+clandef ashcircle 0 "The Ash Circle" 0 0 0
+clandef ashtellis_mansion 4 "Ashtellis Mansion" 0 0 0
+clandef ash_circle 0 "The Ash Circle" 0 0 0
+clandef asma_keep 0 "Asma Household" 0 0 0
+clandef astirian_explorers 0 "Astirian Explorers" 0 0 0
+clandef astirian_mining 0 "Astirian Mining Co." 0 0 0
+clandef astirian_staff 0 "Staff of Lord Astirian" 0 0 0
+clandef astirian_villeins 0 "Dwellers of Anorien" 0 0 0
+clandef azgara_adun 0 "Azgara Adun" 0 0 0
+clandef azogs_fist 0 "Azogs Fist" 0 0 0
+clandef azog_warhost 41 "Azog Warhost" 0 0 0
+clandef baakath-egthela 0 "Baakath-Egthela" 0 0 0
+clandef baakath-morgul 0 "Baakath Morgul" 0 0 0
+clandef bakers 0 "The Fellowship of Bakers" 0 0 0
+clandef balchadmin 0 "Balchoth Administration" 0 0 0
+clandef balchoth_vanguard 0 "Faithful of Khamul" 0 0 0
+clandef banned_battered_shield 0 "Banned from the Shield" 0 0 0
+clandef banned_gilded_lily 0 "Banned from the Gilded Lily" 0 0 0
+clandef banned_mt 0 "Banned from Minas Tirith" 0 0 0
+clandef banned_shield 0 "Banned from the Battered Shield" 0 0 0
+clandef barahir_band 0 "The Band of Barahir" 0 0 0
+clandef barrowwight 0 "Barrow Wight" 0 0 0
+clandef bar_caged 0 "Barskhs Cage" 0 0 0
+clandef battered_shield 0 "The Battered Shield Tavern" 0 0 0
+clandef bcs 0 "Band of the Crimson Serpent" 0 0 0
+clandef bedders_rest 0 "Bedder`s Rest Inn" 0 0 0
+clandef bells 0 "Bellringers" 0 0 0
+clandef bftadmin 0 "Bone Face Administration" 0 0 0
+clandef birnam_steeds 0 "Birnam Steeds" 0 0 0
+clandef black-market 0 "Black Marketeers" 0 0 0
+clandef black-rangers 0 "The Black Rangers" 0 0 0
+clandef black-vulture 0 "The Black Vultures" 0 0 0
+clandef blackdice 0 "Black Dice" 0 0 0
+clandef blackrend 0 "Blackrends Band" 0 0 0
+clandef blackroot_hunting 0 "Blackroot Hunting Co." 0 0 0
+clandef black_lotus 0 "The Black Lotus" 0 0 0
+clandef black_ravens 0 "The Ravens" 0 0 0
+clandef black_watch 24 "The Black Watch" 0 0 0
+clandef bleaknest 0 "Waterhole Staff" 0 0 0
+clandef bloated_goblin 0 "Bloated Goblin Tavern" 0 0 0
+clandef bloodhood 0 "The Bloodhood" 0 0 0
+clandef bloodring 0 "The Blood Ring" 0 0 0
+clandef bloody_scalpel 0 "The Bloody Scalpel" 0 0 0
+clandef bn_gateguard 0 "Black Numenorean Sector Gateguard" 0 0 0
+clandef boarshead_staff 0 "Staff of the Boars Head Inn" 0 0 0
+clandef bogglers 0 "The Boggle Clan" 0 0 0
+clandef boggrusk_family 0 "The Boggrusk Family" 0 0 0
+clandef bomani 0 "The Tribe of Bomani" 0 0 0
+clandef boneface 0 "The Eyes of Blood" 0 0 0
+clandef borogil_furn 0 "Borogil's Furniture Shop" 0 0 0
+clandef borogil_heledhnen 0 "Glaneryn Weald" 0 0 0
+clandef borogil_npcs 0 "Borogil NPCs" 0 0 0
+clandef brennas_threads 0 "Brennas Threads" 0 0 0
+clandef brenna_booth 0 "Calaelen Family" 0 0 0
+clandef brothel_staff 0 "Reflected Moon Clan Brothel Workers" 0 0 0
+clandef brotherhood 0 "The Brotherhood" 0 0 0
+clandef brotherhood_palm 7 "Brotherhood of the Palm" 0 0 0
+clandef burkes_back 0 "Burkes Back Room" 0 0 0
+clandef burkes_shop 0 "Burkes Well-Worn Wonders" 0 0 0
+clandef buroda 0 "Odulun Salvage and Resale Fort Capture" 0 0 0
+clandef burodadawar 0 "Buroda Dawar" 0 0 0
+clandef butcher_shop 0 "Butcher Shop" 0 0 0
+clandef butcher_store 0 "The Butcher Store" 0 0 0
+clandef bw_servant 0 "Servants of the Black Watch" 0 0 0
+clandef caadmin 0 "Crimson Arms Administration" 0 0 0
+clandef cabal-leathercraft 0 "Leathercrafters of the Cabal" 0 0 0
+clandef cabal_apothecary 0 "Apothecaries of the Cabal" 0 0 0
+clandef cabal_armorer 0 "Armorers of the Cabal" 0 0 0
+clandef cabal_jeweler 0 "Jewelers of the Cabal" 0 0 0
+clandef cabal_metalcrafter 0 "Metalcrafters of the Cabal" 0 0 0
+clandef cabal_seamstress 0 "Seamstress of the Cabal" 0 0 0
+clandef cabal_weaponsmith 0 "Weaponsmiths of the Cabal" 0 0 0
+clandef cabal_woodwright 0 "Woodwrights of the Cabal" 0 0 0
+clandef cadreamontheryn 0 "The Cadre of Amon Theryn" 0 0 0
+clandef caera_org 0 "Caera Family" 0 0 0
+clandef cailyn_cao_brew 0 "Cailyns Conconcotions Employees" 0 0 0
+clandef callumsteed 0 "Callum Steeds" 0 0 0
+clandef cami_npcs 0 "Camis Mobiles" 0 0 0
+clandef camrya_npc 0 "Camrya NPCs" 0 0 0
+clandef caohilhammer 0 "Hildorms Bearded Hammer" 0 0 0
+clandef caolafon-citizen 0 "Citizens of Caolafon" 0 0 0
+clandef cao_bakery 0 "Caolafon Collective Bakery" 0 0 0
+clandef cao_butcher 0 "Butchery Employees of the Guild Collective" 0 0 0
+clandef cao_gherdin 0 "Employees of Gherdins Timbers" 0 0 0
+clandef cao_guild 0 "The Guild Collective of Caolafon" 0 0 0
+clandef cao_lorehouse 0 "Friends of the Caolafon Lorehouse" 0 0 0
+clandef cao_lore_shop 0 "Caolafon Lorehouse Shop Employees" 0 0 0
+clandef cao_marsh 45 "The Wardenry of Caolafon Marsh" 0 0 0
+clandef cao_mw_officers 45 "Officers of the Caolafon Wardenry" 0 0 0
+clandef cao_mw_translate 0 "Translators for the Marsh Wardens" 0 0 0
+clandef cao_ring_guardians 0 "Guardians of the Ring" 0 0 0
+clandef caravaner 0 "Registered Caravaner of Tur Edendor" 0 0 0
+clandef carnivores 0 "Wild Carnivores" 0 0 0
+clandef carvedoak 11 "The Carved Oak" 0 0 0
+clandef cask_guest 0 "Guests of the Foaming Cask" 0 0 0
+clandef celeban 0 "Celeban & Company" 0 0 0
+clandef celerdain_apartment 0 "The Rath Celerdain Apartment" 0 0 0
+clandef celerdain_appartment 0 "The Rath Celerdain Appartment" 0 0 0
+clandef ceolwulfnpc 0 "Ceolwulf NPC" 0 0 0
+clandef champions_gym 0 "Champions Gym" 0 0 0
+clandef chandlers 0 "The Fellowship of Chandlers" 0 0 0
+clandef citadelguard 1 "Minas Tirith Citadel Guard" 0 0 0
+clandef citizen_amdir 0 "Citizen of Amdir" 0 0 0
+clandef city_fellows 0 "Fellows of Minas Tirith" 0 0 0
+clandef cladimir 1 "Cladimirs Metalskins" 0 0 0
+clandef claw 0 "The Claw" 0 0 0
+clandef clothwrights 0 "The Fellowship of Clothwrights" 0 0 0
+clandef coach_tavern 0 "Coach and Hall Tavern" 0 0 0
+clandef cobra 80 "Silvermoon Cobra" 0 0 0
+clandef cobra_enforcers 80 "Silvermoon Cobra Enforcers" 0 0 0
+clandef com 0 "The Cult of Morgoth" 0 0 0
+clandef com-priests 0 "The Priesthood of the Cult of Morgoth" 0 0 0
+clandef com_heavies 0 "The Cult of Morgoth Heavies" 0 0 0
+clandef cora_npc 0 "Cora NPCs" 0 0 0
+clandef corsairs 24 "The Rigging Rats Crew" 0 0 0
+clandef crabangador 0 "The Tower of Craban Gador" 0 0 0
+clandef crimson_arms 41 "Crimson Arms of Burzumlub" 0 0 0
+clandef cult 6 "The Cult" 0 0 0
+clandef cult_of_aralak 0 "The Cult of Aralak" 0 0 0
+clandef cutlers 0 "cutlers" 0 0 0
+clandef dalamirmen 0 "Dalamir Five Hundred" 0 0 0
+clandef daomiean_delight 0 "DD Bakery" 0 0 0
+clandef daomiean_storeroom 0 "Daomieans Delight Storeroom" 0 0 0
+clandef dare_org 0 "The Ranch" 0 0 0
+clandef dark_terror 0 "The Dark Terror" 0 0 0
+clandef darnoethfamily 0 "The Darnoeth Family" 0 0 0
+clandef dauntless_compound 0 "The Dauntless Compound" 0 0 0
+clandef davian-pet 0 "Davian Pet Clan" 0 0 0
+clandef dead_rats 0 "The Dead Rats" 0 0 0
+clandef death_givers 0 "The Death Givers" 0 0 0
+clandef demandred_house 0 "Demandred House" 0 0 0
+clandef diamond_dust 0 "Diamond Dust" 0 0 0
+clandef dinen_keep 0 "Dinen Household" 0 0 0
+clandef diorguard 0 "Dior Guard" 0 0 0
+clandef dirk_keep 0 "Dirk Mansion" 0 0 0
+clandef dockworkers 0 "Dockworkers of Osgiliath" 0 0 0
+clandef dol_amroth 0 "Soldiers of Dol Amroth" 0 0 0
+clandef drifting_lily 0 "Drifting Lily Inn" 0 0 0
+clandef drowning_corsair 0 "The Drowning Corsair Inn" 0 0 0
+clandef droxent 0 "Droxycaenes Entourage and Employees" 0 0 0
+clandef druadan_faithful 0 "Order of the Wolf" 0 0 0
+clandef dughaspawn 0 "Dugha's Spawn" 0 0 0
+clandef eastvanguard 2 "The Eastern Vanguard" 0 0 0
+clandef ebon_wolves 0 "The Ebon Wolves" 0 0 0
+clandef edendor_legion 0 "The Legion of Tur Edendor" 0 0 0
+clandef edendor_mine 0 "Miners of Tur Edendor" 0 0 0
+clandef egthela_arena 0 "The Arena" 0 0 0
+clandef egthela_servant 0 "Servants of Egthela" 0 0 0
+clandef egthela_slaves 0 "Slaves of Egthela" 0 0 0
+clandef elantfarm 0 "Elant Farm" 0 0 0
+clandef elena 0 "Greathouse Elena" 0 0 0
+clandef elrar_booth 0 "Elrar's Booth" 0 0 0
+clandef elves_lorien 0 "Elves of Lothlorien" 0 0 0
+clandef endelmar 0 "Endelmar Family" 0 0 0
+clandef engineers 0 "The Fellowship of Engineers" 0 0 0
+clandef eodain_mount 0 "Eodain Mounts" 0 0 0
+clandef eorun_mounts 0 "Eorun Mounts" 0 0 0
+clandef eradan_battalion 22 "The Battalion of Lord Eradan" 0 0 0
+clandef eradan_fellows 0 "Eradans Fellowshipped Staff" 0 0 0
+clandef eradan_lab 0 "Amdir Infirmary Laboratory" 0 0 0
+clandef eradan_leatherwrights 0 "Eradan Leatherworkers" 0 0 0
+clandef eradan_quartermaster 0 "Battalion Quartermasters" 0 0 0
+clandef eradan_smith 0 "Eradan Smiths" 0 0 0
+clandef eradan_vet 0 "Eradan Veterans" 0 0 0
+clandef eradan_woodwright 0 "Eradan Woodwrights" 0 0 0
+clandef erinur_horse 0 "Erinurs Horse" 0 0 0
+clandef erinur_npc 0 "Erinur NPCs" 0 0 0
+clandef erynion_npc 0 "Erynion NPC" 0 0 0
+clandef exlanpet 0 "Exlandriel Pet Clan" 0 0 0
+clandef fahad_cityworker 0 "Fahad Jafari Cityworker" 0 0 0
+clandef fahad_jafari 0 "Fahad Jafari" 0 0 0
+clandef fahad_slummer 0 "Fahad Jafari Slummers" 0 0 0
+clandef family_archard 0 "Archard Family" 0 0 0
+clandef fath_razin_keep 0 "The Household of Fath-Razin"" 0 0 0
+clandef fed_guard 0 "Minas Tirith Federation Guard" 0 0 0
+clandef fellow_family 0 "Family of Fellowship Members" 0 0 0
+clandef festering_wound 0 "The Festering Wound" 0 0 0
+clandef field-cobra 81 "Silvermoon Field Cobra" 0 0 0
+clandef field_cobra 81 "Field Cobra" 0 0 0
+clandef fire_fists 0 "Fire Fists" 0 0 0
+clandef fj_bathhouse 0 "Fahad Jafari Bathhouse" 0 0 0
+clandef flophouse 0 "The Odulun Flophouse" 0 0 0
+clandef formless_brethren 0 "The Brethren of the Formless One" 0 0 0
+clandef forodrenhenfam 0 "Forodrenhen Family" 0 0 0
+clandef fortuitousfox 0 "Fortuitous Fox Adventure Company" 0 0 0
+clandef fortuitous_fox 0 "Fortuitous Fox Adventure Company" 0 0 0
+clandef fox_lily_staff 0 "Fox & Lily Staff" 0 0 0
+clandef galvorn_house 0 "Celeban's Clothing Building Access" 0 0 0
+clandef galvorn_steeds 0 "Galvorn's Steeds" 0 0 0
+clandef gang_one 0 "Vultures Flock Gang" 0 0 0
+clandef gang_three 0 "Drug Gang Three" 0 0 0
+clandef gang_two 0 "The Bator Damang Gang" 0 0 0
+clandef gardokfamily 0 "The Gardok Family" 0 0 0
+clandef gcbrothel 0 "Golden Cat Brothel" 0 0 0
+clandef gcspar 0 "Golden Cat Sparrers" 0 0 0
+clandef giant_insect 0 "Giant Insects" 0 0 0
+clandef gilded_den 0 "The Gilded Den" 0 0 0
+clandef gilded_lily_staff 0 "Gilded Lily Staff" 0 0 0
+clandef glad_moria 0 "Gladiators of Moria" 0 0 0
+clandef glaneryn_weald_workshop 0 "Glaneryn Weald Employees" 0 0 0
+clandef glassmakers 0 "glass" 0 0 0
+clandef goats 0 "Mountain Goat Family" 0 0 0
+clandef goldcatosg 0 "Golden Cat of Osgiliath" 0 0 0
+clandef golden_wolf 0 "Golden Wolf Forest Guide Co." 0 0 0
+clandef goldsmiths 0 "The Fellowship of Goldsmiths" 0 0 0
+clandef gondorian_nobles 0 "Gondorian Nobility" 0 0 0
+clandef gondor_council 0 "The Council of Seven" 0 0 0
+clandef gondor_embassy 8 "Gondorian Embassy" 0 0 0
+clandef gorc_keep 0 "The Triad" 0 0 0
+clandef gothakra 0 "The Gothakra Warband" 0 0 0
+clandef great_market_glass 0 "Great Market Glass" 0 0 0
+clandef grey_will 0 "The Familiars of Grey Will" 0 0 0
+clandef grutz_command_clan 0 "Grutzs Guttahs" 0 0 0
+clandef guest_admin 0 "Guest Lounge Admins" 0 0 0
+clandef gyahsi 0 "GyAhsi Tribe" 0 0 0
+clandef gypsies 0 "Mardrim Family" 0 0 0
+clandef hammerofkhoin 0 "Hammer of Khoin" 0 0 0
+clandef hammers_crew 0 "Hammers Crew" 0 0 0
+clandef handd_home 0 "Hawk and Dove Home Farm" 0 0 0
+clandef haradaic_embassy 0 "Haradaic Embassy" 0 0 0
+clandef harad_embassy 66 "Haradrim Embassy Staff" 0 0 0
+clandef harad_smugglers 0 "Haradrim Smugglers" 0 0 0
+clandef harland_shop 0 "Harland Apothecary" 0 0 0
+clandef harlequin 0 "The Harlequins" 0 0 0
+clandef harlequins 0 "harlequins" 0 0 0
+clandef harlond_docks 0 "Harlond Docks Special Access" 0 0 0
+clandef harl_npcs 0 "Harls NPCs" 0 0 0
+clandef harmony_cottage 0 "Harmony Cottage" 0 0 0
+clandef harul_cat 0 "Haruls Cat" 0 0 0
+clandef hasah_keeper 0 "Shai Nefer Creations" 0 0 0
+clandef hawkestone_staff 0 "Hawkestone Staff" 0 0 0
+clandef hawk_and_dove 0 "The Hawk and Dove Company" 0 0 0
+clandef hawk_dove_2 0 "Hawk and Dove Employees" 0 0 0
+clandef hc_stall 0 "Heren Carnatalion Stall Leader" 0 0 0
+clandef hdguard 0 "The Yeomanry Guard" 0 0 0
+clandef hd_officers 0 "Hawk and Dove Officers" 0 0 0
+clandef hd_wardogs 0 "Home Farm Stall" 0 0 0
+clandef healers 0 "The Fellowship of Healers" 0 0 0
+clandef hedelon_pet 0 "Hedelons Pets" 0 0 0
+clandef heledhen_trade 8 "Heledhen Trading Company" 0 0 0
+clandef heledhnen_trade 0 "Heledhnen Trading Company" 0 0 0
+clandef heoldin_cao_fur 0 "Heoldins Fur and Leather Shop" 0 0 0
+clandef herenyand 0 "Herenyand Family" 0 0 0
+clandef heren_carnatalion 0 "Heren Carnatalion" 0 0 0
+clandef herunan-estate 11 "Herunan Estate" 0 0 0
+clandef hoar_cao_fine 0 "Employees of Hoars Fine Forgery" 0 0 0
+clandef honeyedhand 0 "The Honeyed Hand Apothecary" 0 0 0
+clandef horticulture_fellows 0 "The Fellowship of Horticulturists" 0 0 0
+clandef horticulturist 1 "The Fellowship of Horticulturist" 0 0 0
+clandef horticulturists 0 "Horticulturists" 0 0 0
+clandef horticulturist_shop 0 "A Horticulturist Shop" 0 0 0
+clandef hostelers 0 "The Fellowship of Hostelers" 0 0 0
+clandef housemalred 0 "House of Malred" 0 0 0
+clandef house_courcel 0 "The Courcel Family" 0 0 0
+clandef house_nimrulai 0 "Nimrulai House" 0 0 0
+clandef house_odulun 0 "House Odulun" 0 0 0
+clandef house_usulini 0 "Usulini House" 0 0 0
+clandef humanslaves 0 "Tur Edendorian Gladiators" 0 0 0
+clandef ilgecygar 0 "Ilgecygar Vok" 0 0 0
+clandef imri_eastbane 0 "Crew of the Eastbane" 0 0 0
+clandef inhabitants_moria 41 "Inhabitants Of Moria" 0 0 0
+clandef innkeeps 0 "Innkeeps" 0 0 0
+clandef intrepidcrew 0 "The Crew of the Intrepid" 0 0 0
+clandef intrepidofficers 0 "Officers of the Intrepid" 0 0 0
+clandef ironingot 0 "The Iron Ingot" 0 0 0
+clandef iron_jaws 0 "Iron Jaws" 0 0 0
+clandef isteth_family 1 "Isteth Family" 0 0 0
+clandef ithilien_battalion 22 "The Battalions of Ithilien" 0 0 0
+clandef ithilien_brigands 0 "Ithilien Brigands" 0 0 0
+clandef ithilien_rangers 4 "The Rangers of Ithilien" 0 0 0
+clandef ithil_citizen 0 "The Citizens of Ithilien" 0 0 0
+clandef ithil_dirnaith 0 "Ithilien Dirnaith" 0 0 0
+clandef ithil_orc 0 "Scummy Orcs of South Ithilien" 0 0 0
+clandef ithil_settlement 3 "North Ithilien Settlement" 0 0 0
+clandef javul_keep 0 "Javuls Beasts" 0 0 0
+clandef jerd_pets 0 "Jerdumael Pets" 0 0 0
+clandef jewelers 0 "The Fellowship of Jewelers" 0 0 0
+clandef junk_pile 0 "The Junk Pile Bar" 0 0 0
+clandef jysain_house 0 "Companions of Vrai" 0 0 0
+clandef kajire_keep 0 "Arkdean" 0 0 0
+clandef kamil_jund 0 "The Kamil Jund" 0 0 0
+clandef keeran_npc 0 "Keeran NPC" 0 0 0
+clandef kelbran_family 0 "Kelbran & Amelia Household" 0 0 0
+clandef kem_churti 0 "Kem Churti" 0 0 0
+clandef kenjahka_tribe 0 "The Kenjahka Tribe" 0 0 0
+clandef keshel_npc 0 "Keshel NPC" 0 0 0
+clandef khagdu 0 "Twisted Eye of Khagdu" 0 0 0
+clandef khaiat 0 "The Khaiat Council" 0 0 0
+clandef khoin 0 "khoin1" 0 0 0
+clandef khoinshammer 0 "khoin3" 0 0 0
+clandef khoin_hammer 0 "khoin2" 0 0 0
+clandef kingsguard 1 "The Kingsguard" 0 0 0
+clandef kite_force 0 "Kitemeisters" 0 0 0
+clandef krimp_at_ghash 0 "Krimp-at-Ghash" 0 0 0
+clandef laddy_keepers 0 "Keepers of Laddy" 0 0 0
+clandef lantern 0 "The Lantern Inn Staff" 0 0 0
+clandef lant_vip 0 "The Lantern Exclusive" 0 0 0
+clandef leatherwrights 0 "The Fellowship of Leatherwrights" 0 0 0
+clandef leather_shop 0 "MT Leather Shop" 0 0 0
+clandef legion_admin 0 "The Legion of Tur Edendor Administration" 0 0 0
+clandef leverti 0 "Leverti Charting and Acquisitions" 0 0 0
+clandef library_egthela 0 "The Library of Noirinan" 0 0 0
+clandef lil_npcs 0 "Lilianne NPCs" 0 0 0
+clandef limpers_den 0 "Limpers Den" 0 0 0
+clandef linduial_shop 21 "The Sumptuous Ornament" 0 0 0
+clandef lissys_bakery 0 "Lissys Bakery" 0 0 0
+clandef lodge 3 "The Lodge" 0 0 0
+clandef lodge_prisoners 0 "Prisoners of the Lodge" 0 0 0
+clandef lomibith 0 "Lomibith" 0 0 0
+clandef luciun_npc 0 "Luciuns NPCs" 0 0 0
+clandef maerin_company 0 "Maerin Company Undertaking" 0 0 0
+clandef mail_mt 0 "Mail of Minas Tirith" 0 0 0
+clandef mail_tirith 0 "The Mail of Minas Tirith" 0 0 0
+clandef makkash_pets 0 "makkash_pets" 0 0 0
+clandef malred 0 "Malred Family" 0 0 0
+clandef malred_guard 11 "The Malred Guard" 0 0 0
+clandef malred_steeds 10 "The Malred Stables" 0 0 0
+clandef Mal_spon_merchant 0 "Malred Sponsored Merchant" 0 0 0
+clandef marchwardens 0 "March Wardens of Moria" 0 0 0
+clandef marketeer 0 "Marketeers of the Annon Borough" 0 0 0
+clandef masons 0 "The Fellowship of Masons" 0 0 0
+clandef mast_glad 0 "Master of Gladiators" 0 0 0
+clandef matissa_npc 0 "Matissa NPCs" 0 0 0
+clandef meadhall_renters 0 "Mead Hall Renters" 0 0 0
+clandef meadhall_workers 0 "Workers of the Mead Hall" 0 0 0
+clandef medi_plants 0 "Medicinal Plants" 0 0 0
+clandef mehene_door 0 "Mehene Door Clan" 0 0 0
+clandef melchin 0 "Melchins Epicurian Endeavours" 0 0 0
+clandef menkins 0 "The Menkins Clan" 0 0 0
+clandef mens_clothing 0 "Mens Clothing Shop" 0 0 0
+clandef merenesh_fam 0 "Merenesh Family" 0 0 0
+clandef metalsmiths 0 "The Fellowship of Metalsmiths" 0 0 0
+clandef metalsmithsfellow 0 "Metalsmiths Fellowship" 0 0 0
+clandef militaryrecruits 0 "Military Recruits" 0 0 0
+clandef military_trainers 0 "Battalion Recruitment Trainers" 0 0 0
+clandef milonara 0 "The Milonara Mines" 0 0 0
+clandef minas_tirith_council 0 "Minas Tirith City Council" 0 0 0
+clandef mineguard 0 "Mount Mindolluin Mine Guard" 0 0 0
+clandef mineworker 0 "Mount Mindolluin Miners and Staff" 0 0 0
+clandef minion_ww_ithil 12 "Ithilien Werewolf Minion" 0 0 0
+clandef mm_denizens 0 "The Denizens of Minas Morgul" 0 0 0
+clandef monsho_akrab 0 "The Monsho Akrab" 0 0 0
+clandef montsho_akrab 0 "Montsho Akrab" 0 0 0
+clandef mordor_char 24 "Denizen of Mordor" 0 0 0
+clandef mordor_slavers 23 "The Reflected Moon Clan" 0 0 0
+clandef moria_dwellers 0 "Dwellers of Moria" 0 0 0
+clandef moria_horde 0 "The Hordes of Moria" 0 0 0
+clandef moria_hordes 0 "Hordes of Moria" 0 0 0
+clandef moria_pack 0 "Moria Warg Pack" 0 0 0
+clandef moria_rangers 40 "Vale Rangers" 0 0 0
+clandef mtc_council 1 "Annon Borough Council" 0 0 0
+clandef mt_aristo 0 "Minas Tirith's Aristocracy" 0 0 0
+clandef mt_barus 0 "The Mail of Minas Tirith" 0 0 0
+clandef mt_blades 0 "The Blades of Minas Tirith" 0 0 0
+clandef mt_block_stock_barrel 0 "Block, Stock & Barrel Staff" 0 0 0
+clandef mt_bootleggers 7 "Bootleggers" 0 0 0
+clandef mt_both_class 0 "Minas Tirith Upper and Lower Class" 0 0 0
+clandef mt_citizens 0 "Dwellers in Gondor" 0 0 0
+clandef mt_citycouncil 0 "Minas Tirith City Council" 0 0 0
+clandef mt_cityworkers 0 "The Cityworkers of Minas Tirith" 0 0 0
+clandef mt_clever_cut_butcher 1 "The Clever Cut Staff" 0 0 0
+clandef mt_jewel 0 "The Jewel of Minas Tirith" 0 0 0
+clandef mt_lower_class 0 "Minas Tirith Lower Class" 0 0 0
+clandef mt_noble 0 "Minas Tirith's Nobility and Quasinobility" 0 0 0
+clandef mt_ratcatchers 0 "The Ratcatchers of Minas Tirith" 0 0 0
+clandef mt_residential_1 0 "MT Residence 1" 0 0 0
+clandef mt_residential_10 0 "MT Residence 10" 0 0 0
+clandef mt_residential_11 0 "MT Residence 11" 0 0 0
+clandef mt_residential_12 0 "MT Residence 12" 0 0 0
+clandef mt_residential_13 0 "MT Residence 13" 0 0 0
+clandef mt_residential_2 0 "MT Residence 2" 0 0 0
+clandef mt_residential_3 0 "MT Residence 3" 0 0 0
+clandef mt_residential_4 0 "MT Residence 4" 0 0 0
+clandef mt_residential_5 0 "MT Residence 5" 0 0 0
+clandef mt_residential_6 0 "MT Residence 6" 0 0 0
+clandef mt_residential_7 0 "MT Residence 7" 0 0 0
+clandef mt_residential_8 0 "MT Residence 8" 0 0 0
+clandef mt_residential_9 0 "MT Residence 9" 0 0 0
+clandef mt_shelter 0 "Minas Tirith Shelter" 0 0 0
+clandef mt_shopfront_1 0 "MT Shopfront 1" 0 0 0
+clandef mt_shop_1 0 "MT Shop 1" 0 0 0
+clandef mt_shop_10 0 "MT Shop 10" 0 0 0
+clandef mt_shop_11 0 "MT Shop 11" 0 0 0
+clandef mt_shop_12 0 "MT Shop 12" 0 0 0
+clandef mt_shop_13 0 "MT Shop 13" 0 0 0
+clandef mt_shop_14 0 "MT Shop 14" 0 0 0
+clandef mt_shop_2 0 "MT Shop 2" 0 0 0
+clandef mt_shop_3 0 "MT Shop 3" 0 0 0
+clandef mt_shop_4 0 "MT Shop 4" 0 0 0
+clandef mt_shop_5 0 "MT Shop 5" 0 0 0
+clandef mt_shop_6 0 "MT Shop 6" 0 0 0
+clandef mt_shop_7 0 "MT Shop 7" 0 0 0
+clandef mt_shop_8 0 "MT Shop 8" 0 0 0
+clandef mt_shop_9 0 "MT Shop 9" 0 0 0
+clandef mt_stall_1 0 "MT Stall 1" 0 0 0
+clandef mt_stall_10 0 "MT Stall 10" 0 0 0
+clandef mt_stall_11 0 "MT Stall 11" 0 0 0
+clandef mt_stall_12 0 "MT Stall 12" 0 0 0
+clandef mt_stall_13 0 "MT Stall 13" 0 0 0
+clandef mt_stall_14 0 "MT Stall 14" 0 0 0
+clandef mt_stall_2 0 "MT Stall 2" 0 0 0
+clandef mt_stall_3 0 "MT Stall 3" 0 0 0
+clandef mt_stall_4 0 "MT Stall 4" 0 0 0
+clandef mt_stall_5 0 "MT Stall 5" 0 0 0
+clandef mt_stall_6 0 "MT Stall 6" 0 0 0
+clandef mt_stall_7 0 "MT Stall 7" 0 0 0
+clandef mt_stall_8 0 "MT Stall 8" 0 0 0
+clandef mt_stall_9 0 "MT Stall 9" 0 0 0
+clandef mt_tavern_1 0 "MT Tavern 1" 0 0 0
+clandef mt_tavern_2 0 "MT Tavern 2" 0 0 0
+clandef mt_theatre 0 "Theatre of Minas Tirith" 0 0 0
+clandef mt_underground 0 "Underground of Minas Tirith" 0 0 0
+clandef mt_upperclass 0 "Upperclassmen of Minas Tirith" 0 0 0
+clandef mt_upper_class 0 "Minas Tirith Upper Class" 0 0 0
+clandef mynewclanwesee 0 "Guardians Of The Ring" 0 0 0
+clandef m_t_theatre 0 "Minas Tirith Theatre" 0 0 0
+clandef naiseen_npc 11 "Naiseen and Co." 0 0 0
+clandef nardoar_pet 0 "Narodar and his Pets" 0 0 0
+clandef narodar_pet 0 "Narodar and his Pets" 0 0 0
+clandef narzil_keep 0 "narzil_keep" 0 0 0
+clandef naurolen_npc 0 "Naurolen NPC" 0 0 0
+clandef naya_fam 0 "Naya's Family" 0 0 0
+clandef nebavla_tribe 0 "Nebavla Tribe" 0 0 0
+clandef nida_keep 0 "Nidas Toys" 0 0 0
+clandef nith_farmers 4 "North Ithilien Farmers" 0 0 0
+clandef nith_militia 4 "North Ithilien Militia" 0 0 0
+clandef nobles 0 "Gondorian Nobles" 0 0 0
+clandef noghren_comp 0 "The Noghren Ithilien Company" 0 0 0
+clandef northlands_admin 0 "Northlands Administrators" 0 0 0
+clandef northlands_bandits 0 "Northlands Bandits" 0 0 0
+clandef northland_wanderer 42 "Northman Wanderers" 0 0 0
+clandef no_stare 0 "Staring Exempt" 0 0 0
+clandef nuwor_shop 21 "Innovative Creations" 0 0 0
+clandef olamerfam 42 "Olamer Family" 0 0 0
+clandef olde_forge 0 "Ye Olde Forge" 0 0 0
+clandef old_vanguard 0 "The Old Vanguard of Osgiliath" 0 0 0
+clandef olrein_sons 0 "Olrein and Sons" 0 0 0
+clandef orcslaves 0 "Morgul Yrcish Gladiators" 0 0 0
+clandef osgbakery 0 "The Osgiliath Bakery" 0 0 0
+clandef osgimerc 0 "The Osgiliath Mercantile and Trading Company" 0 0 0
+clandef osgi_citizens 0 "The Citizens of Osgiliath" 0 0 0
+clandef osgi_council 0 "The Osgiliath Council" 0 0 0
+clandef osgi_lycaeum 0 "The Lycaeum" 0 0 0
+clandef osgi_passage 0 "Osgiliath Passage" 0 0 0
+clandef osgi_watch 2 "Osgiliath City Watch" 0 0 0
+clandef osgmerchant_fed 0 "The Osgiliath Merchant's Federation" 0 0 0
+clandef osgsanc 0 "The Osgiliath Sanctum" 0 0 0
+clandef osg_garrison 2 "The Osgiliath Garrison" 0 0 0
+clandef outpost_blacksmith_shop 0 "Outpost Blacksmith Shop" 0 0 0
+clandef outpost_clothier 0 "Outpost Clothier Shop" 0 0 0
+clandef outpost_clothing 0 "Outpost Clothing Shop" 0 0 0
+clandef outpost_farmers 0 "Farmers of the Outpost" 0 0 0
+clandef outpost_guilds 0 "Guild Workers of the Outpost" 0 0 0
+clandef outpost_healer_shop 0 "Outpost Healers" 0 0 0
+clandef outpost_hunters 0 "Hunters of the Outpost" 0 0 0
+clandef outpost_leather_shop 0 "Outpost Leather Shop" 0 0 0
+clandef outpost_miners 0 "Miners of the Outpost" 0 0 0
+clandef outpost_outsider 0 "Outsider of the Outpost" 0 0 0
+clandef outpost_stables 0 "Outpost Stables" 0 0 0
+clandef outpost_timberwrights 0 "Timberwrights of the Outpost" 0 0 0
+clandef outpost_wood_shop 0 "Outpost Wood Shop" 0 0 0
+clandef pawnshop 0 "Osgiliath Pawn and Mercantile" 0 0 0
+clandef pel-agar 0 "Pel Agar" 0 0 0
+clandef pelennor_log 0 "The Loggers of Pelennor" 0 0 0
+clandef peltirith 0 "The Pel-Tirith Patrol" 0 0 0
+clandef pel_anorien 3 "Pel-Tirith Anorien Garrison" 0 0 0
+clandef pel_ecthel_mounts 0 "Pel Ecthel Mounts" 0 0 0
+clandef pel_n_ithilien 2 "Pel-Tirith Northern Ithilien Garrison" 0 0 0
+clandef pel_pelennor 3 "Pel-Tirith Pelennor Garrison" 0 0 0
+clandef perfumers 0 "The Fellowship of Perfumers" 0 0 0
+clandef plaza_apartments 0 "Plaza of the Sun Apartments" 0 0 0
+clandef prison_camp 0 "Anorien Prison Camp" 0 0 0
+clandef privileged 0 "Privileged of Tur Edendor" 0 0 0
+clandef privileged_gladiator 0 "The Privileged Gladiators" 0 0 0
+clandef rabbon_co 0 "Rabbon Trading Company" 0 0 0
+clandef radiantswan 0 "Radiant Swan" 0 0 0
+clandef ragnyyris_mob 8 "Ragnyyris Mobile" 0 0 0
+clandef ralan-salvage 0 "Odulun Salvage and Resale" 0 0 0
+clandef ralte_weaponsmith_shop 0 "The Staff of Raltes Fine Blades" 0 0 0
+clandef rammasgate 0 "Rammas Echor Gate Access" 0 0 0
+clandef rath_npc 0 "Rathekh NPC" 0 0 0
+clandef raven 0 "The Ravens" 0 0 0
+clandef ravens_estare 0 "Ravens Estate"" 0 0 0
+clandef ravens_estate 0 "Ravens Estate" 0 0 0
+clandef ravens_estates 0 "Raven Estates" 0 0 0
+clandef ravens_guard 0 "Ravens Guard"" 0 0 0
+clandef ravens_sinister 0 "Ravens Sinister" 0 0 0
+clandef raven_guard 0 "The Raven Guard" 0 0 0
+clandef redcloak 0 "The Red-Cloaks" 0 0 0
+clandef reds_academy 0 "Reds Academy" 0 0 0
+clandef reflected_moon_barracks 0 "The Tower Barracks" 0 0 0
+clandef reflected_moon_officers 0 "Officers of the Reflected Moon Clan" 0 0 0
+clandef reflected_moon_treasury 0 "The Tower Treasury" 0 0 0
+clandef reinas_family 0 "Reinas Family" 0 0 0
+clandef reinhart_trading 0 "The Reinhart Trading Company" 0 0 0
+clandef renfrew 0 "renfrew" 0 0 0
+clandef rentir_brothers 0 "Rentir Brothers" 0 0 0
+clandef rentir_brothers_company 0 "Rentir Brothers Company" 0 0 0
+clandef re_pets 0 "Raeth/Eoven Pet Clan" 0 0 0
+clandef rhubarb_ninja 0 "Ninjas of Rhubarb" 0 0 0
+clandef riverwatch 0 "River Watch" 0 0 0
+clandef river_rat_tavern 0 "The River Rat Tavern" 0 0 0
+clandef roach 0 "Roach Family" 0 0 0
+clandef rogues 7 "The Fellowship of Rogues" 0 0 0
+clandef rook_pawn_shop 0 "Rook takes Pawnshop" 0 0 0
+clandef rose_of_gondor 0 "The Rose of Gondor" 0 0 0
+clandef rough_element 0 "The Rough Element" 0 0 0
+clandef rynd_permaith_restricted 0 "Rynd Permaith Restricted" 0 0 0
+clandef safehouse 0 "Secret Safe House" 0 0 0
+clandef sages 0 "The Fellowship of Sages" 0 0 0
+clandef saibeth 60 "The Saibeth" 0 0 0
+clandef sak_guard 0 "The Saklithan Manor Guard" 0 0 0
+clandef sak_manor 0 "Saklithan Manor" 0 0 0
+clandef salmandier_keep 0 "The House of Ab Yashina" 0 0 0
+clandef sanctuary_employees 0 "Employees of the Students Sanctuary" 0 0 0
+clandef saveck_shop 0 "Master Saveck Shop" 0 0 0
+clandef saw_and_cleaver_butchery 0 "Cleaver Butchery" 0 0 0
+clandef scorched_hand 0 "The Scorched Hand" 0 0 0
+clandef scorpions 82 "The Scorpions" 0 0 0
+clandef scorpions_den 0 "The Scorpion`s Den" 0 0 0
+clandef seekers 0 "The Order of the Seekers of Lost Numenor" 0 0 0
+clandef selena_shop 0 "Jewelry Shop Staff" 0 0 0
+clandef servantsofthesteward 0 "The Servants of the Steward" 0 0 0
+clandef sewer_doll 0 "Sewer Dolls" 0 0 0
+clandef shaded 0 "Shaded" 0 0 0
+clandef shadow-cult 0 "The Cult of the Shadow" 0 0 0
+clandef shallowbrook 0 "Shallowbrook" 0 0 0
+clandef shariah_keep 0 "Shariah and Company" 0 0 0
+clandef shield_renters 0 "Tenants of the Battered Shield Tavern" 0 0 0
+clandef shining-knife 0 "The Shining Knife" 0 0 0
+clandef siegecrafter 0 "Siegecrafters" 0 0 0
+clandef silent 0 "Silent Brotherhood" 0 0 0
+clandef silvermoon 73 "Silvermoon Dervish" 0 0 0
+clandef silverstar 0 "The Silver Star" 0 0 0
+clandef silvertear 0 "The Silver Tear" 0 0 0
+clandef silverthorn 0 "House of Moravian Silverthorns" 0 0 0
+clandef silver_linings 0 "Silver Linings" 0 0 0
+clandef silver_saddle 0 "The Silver Saddle" 0 0 0
+clandef sindbar 0 "Sindbar Family" 0 0 0
+clandef singrave-mercs 0 "Singrave Mercenaries" 0 0 0
+clandef sin_spon_merchant 0 "Sindbar Sponsored Merchant" 0 0 0
+clandef sithis_npc 0 "Sithis NPCs" 0 0 0
+clandef slavers 0 "The Slaver's Guild" 0 0 0
+clandef smashed_pick 0 "The Smashed Pick" 0 0 0
+clandef snaah_keep 0 "Snaah Keep" 0 0 0
+clandef snakebite 0 "Snakebite Tavern Employees" 0 0 0
+clandef snarling_wuldane 0 "Snarling Wuldane" 0 0 0
+clandef society_seekers 0 "The Society of Seekers" 0 0 0
+clandef soldiers_rest 0 "The Soldiers Rest" 0 0 0
+clandef solmund_pets 0 "Solmund Pet Clan" 0 0 0
+clandef solvson_family 0 "The Solvson Family" 0 0 0
+clandef south_warg 10 "Wargs of the Ithilien" 66080 66079 0
+clandef spears_thrust 0 "Spears Thrust" 0 0 0
+clandef spiders 0 "Ravine Spiders" 0 0 0
+clandef spinning_sands 0 "Spinning Sands" 0 0 0
+clandef spotted_falcon 0 "The Spotted Falcon Hunting Company" 0 0 0
+clandef standstone 11 "The Standing Stone" 0 0 0
+clandef steelswans 0 "Steel Swans" 0 0 0
+clandef steward_supply 0 "Suppliers of the Steward" 0 0 0
+clandef stone_acorn 0 "Stone Acorn Masonry" 0 0 0
+clandef stormcrow 0 "The Storm Crows" 0 0 0
+clandef strange_brew 0 "The Strange Brew Tavern" 0 0 0
+clandef street-traders 0 "Street Trader License" 0 0 0
+clandef strongroom_eradan 0 "The Strongroom of Lord Eradan" 0 0 0
+clandef students_moryende 0 "Students of Moryende" 0 0 0
+clandef student_sanctuary 0 "Students Sanctuary Private Wing" 0 0 0
+clandef sun_clinic 0 "The Plaza of the Sun Clinic" 0 0 0
+clandef swamplife 0 "Creatures of the Marsh" 0 0 0
+clandef sweet_escapes 0 "Sweet Escapes Bakery" 0 0 0
+clandef swillhole 0 "The Swill Hole Crew" 0 0 0
+clandef syeira_npc 0 "Syeira NPC" 0 0 0
+clandef talikja_manor 0 "Talikja Manor" 0 0 0
+clandef talon_fahad 0 "Talon Fahad" 0 0 0
+clandef tarius_mouse 0 "The Mouse of Tarius" 0 0 0
+clandef tecouncil 0 "The Trade Council of Tur Edendor" 0 0 0
+clandef teldenmor 0 "Teldenmor Support" 0 0 0
+clandef terendil_leatherworker_shop 0 "The Staff of Terendils Leathergoods" 0 0 0
+clandef terendil_tannery 0 "The Pelennor Tannery" 0 0 0
+clandef test_clan 0 "Test Clan" 0 0 0
+clandef te_council 0 "The Trade Council of Tur Edendor" 0 0 0
+clandef te_ravens 0 "The Ravens of Tur Edendor" 0 0 0
+clandef thames_vineyard 10 "Thames Vineyard" 0 0 0
+clandef the 1 "The Minas Tirith Guard" 0 0 0
+clandef theneworder 0 "The New Order" 0 0 0
+clandef theoldguesthouse 0 "The Old Guest House" 0 0 0
+clandef the_unseen 0 "The Unseen" 0 0 0
+clandef the_white_lamps 0 "The White Lamps" 0 0 0
+clandef thiam_fam 0 "Thiam Family" 0 0 0
+clandef thornhill_farm 0 "Thornhill Farm" 0 0 0
+clandef tinden_fam 0 "Tinden Family" 0 0 0
+clandef tirithguard 1 "The Minas Tirith City Guard" 0 0 0
+clandef tirithguard_11 11 "Minas Tirith City Watch, z11" 0 0 0
+clandef tirithguard_3 3 "Minas Tirith City Watch, z3" 0 0 0
+clandef tirithjailhouse 1 "Minas Tirith Jailhouse" 0 0 0
+clandef tirith_first 1 "Minas Tirith First Watch" 0 0 0
+clandef tirith_roads 3 "Minas Tirith Highway and Waterway Watch" 0 0 0
+clandef tirith_second 1 "Minas Tirith Second Watch" 0 0 0
+clandef tirnenestel_leathers 0 "Tirnenestels Leathers" 0 0 0
+clandef tirnens_traders 0 "Trade Sentries" 0 0 0
+clandef toalla-keep 0 "Toalla Keep" 0 0 0
+clandef tolim_keep 0 "Tolim Guards" 0 0 0
+clandef trusted_este 0 "Trusted of Este" 0 0 0
+clandef trusted_faithful 0 "Trusted of the Faithful" 0 0 0
+clandef umbar_druggies 0 "Khaskhas Craving Corsairs" 0 0 0
+clandef undead_magic 0 "Knowledge of the Undead" 0 0 0
+clandef uruk-hai 67 "The Legions of the Uruk-Hai" 0 0 0
+clandef usuluni 0 "Greathouse Usuluni" 0 0 0
+clandef vaccmidnight 0 "Vaccinated -- Midnight Fog" 0 0 0
+clandef vacc_midnight_fog 0 "Vaccinated Against Fog" 0 0 0
+clandef vadok_kraun 0 "The Blood Watch" 0 0 0
+clandef vadok_kraun_allies 0 "Allies of the Death Swarm" 0 0 0
+clandef valdans_thugs 0 "The Borough Collective" 0 0 0
+clandef valewatch 2 "The Watchers of the Vale" 0 0 0
+clandef vang_dogs1 1 "Vanguard Dogs 1" 0 0 0
+clandef vanstore 0 "Vanguard Storage" 0 0 0
+clandef vanwarehouse 0 "Vanguard Warehouse" 0 0 0
+clandef vardan_npc 0 "Vardan NPC" 0 0 0
+clandef varranis 0 "Varranis Family" 0 0 0
+clandef villein_assembly 0 "Villein Assembly" 0 0 0
+clandef villein_stall_1 0 "Wardogs Stall 1" 0 0 0
+clandef villein_stall_10 0 "Wardogs Stall 10" 0 0 0
+clandef villein_stall_12 0 "Wardogs Stall 12" 0 0 0
+clandef villein_stall_13 0 "The Emerald Leaf" 0 0 0
+clandef villein_stall_2 0 "Wardogs Stall 2" 0 0 0
+clandef villein_stall_3 0 "Wardogs Stall 3" 0 0 0
+clandef villein_stall_4 0 "Wardogs Stall 4" 0 0 0
+clandef villein_stall_5 0 "Wardogs Stall 5" 0 0 0
+clandef villein_stall_6 0 "Wardogs Stall 6" 0 0 0
+clandef villein_stall_7 0 "Wardogs Stall 7" 0 0 0
+clandef villein_stall_8 0 "Wardogs Stall 8" 0 0 0
+clandef villein_stall_9 0 "Wardogs Stall 9" 0 0 0
+clandef viridity_blades 0 "Blades of Viridity" 0 0 0
+clandef volensby_family 0 "The Volensby Family" 0 0 0
+clandef wadi_mining 0 "Wadi Mining Company" 0 0 0
+clandef wardenry_vips 0 "Extended Members of the Wardenry" 0 0 0
+clandef warden_blair 0 "Warden Blair Clan" 0 0 0
+clandef warden_iola 0 "Warden Iola Clan" 0 0 0
+clandef wardog 0 "Wardog Inn" 0 0 0
+clandef wardog_stable 0 "Wardog Inn Stables" 0 0 0
+clandef wargsofdoom 0 "Wargs of Doom" 0 0 0
+clandef warg_head 0 "The Adham Asad" 0 0 0
+clandef warsheep 0 "War Sheep" 0 0 0
+clandef watch_dogs 11 "Watch Dogs" 0 0 0
+clandef wayside_tavern 0 "The Wayside Tavern Employees" 0 0 0
+clandef weaponsmiths 0 "The Fellowship of Weaponsmiths" 0 0 0
+clandef web_eyes 0 "The Web of Eyes" 0 0 0
+clandef westmansweed 0 "Westmansweed Shop" 0 0 0
+clandef whitestag_farm 0 "White Stag Farm" 0 0 0
+clandef white_city_furrier 1 "White City Furrier" 0 0 0
+clandef white_horse_butch 0 "White Horse Butchery" 0 0 0
+clandef white_stag 0 "White Stag Trading Co." 0 0 0
+clandef willow 0 "Willow Family" 0 0 0
+clandef willow_farm 0 "Willow Farm" 0 0 0
+clandef winged_stallion 0 "The Winged Stallion Imports and Exports" 0 0 0
+clandef winged_stallion_clothing 0 "Winged Stallion Clothing and Textiles" 0 0 0
+clandef witchking_horde 0 "The Witchkings Horde" 0 0 0
+clandef wizardstaff 1 "Wizard Cafe Staff" 0 0 0
+clandef wizard_den 0 "The Wizards Den" 0 0 0
+clandef wizcafe_staff 0 "The Wizards Cafe Staff" 0 0 0
+clandef wizcafe_staff1 1 "Wizard Cafe Staff" 0 0 0
+clandef wizcafe_vip 1 "The Wizards Cafe VIP" 0 0 0
+clandef wolfcompany 0 "Company of the Wolf" 0 0 0
+clandef woodwrights 0 "The Fellowship of Woodwrights" 0 0 0
+clandef wotd_pregame 0 "The Watchers of the Dale Pre-Game Outfitting Area" 0 0 0
+clandef yusinafah_keep 0 "Yusinafah Keep" 0 0 0
+clandef yusinafah_pet 0 "Yusinafahs Pet" 0 0 0
+clandef yvitori_shop 0 "Yvitoris Shop" 0 0 0
+clandef z3_astirian_wardens 3 "Wardens of Astirian, First" 0 0 0
+clandef z8_astirian_wardens 8 "Wardens of Astirian, Second" 0 0 0
+clandef zelthar 0 "Zelthar's House of Healing" 0 0 0

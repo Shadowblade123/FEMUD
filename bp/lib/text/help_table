@@ -1,0 +1,55 @@
+# Help Table File
+# This file contains help topics and their associated keywords
+# Format: keyword1 keyword2 keyword3
+# Help text follows until a line starting with #
+
+HELP
+help command
+# The HELP command allows you to get information about various topics in the game.
+# Type 'help <topic>' to get help on a specific topic, or just 'help' to see
+# a list of available help topics.
+
+COMMANDS
+commands
+# This will show you a list of available commands in the game.
+# Type 'help <command>' for detailed information about a specific command.
+
+QUIT
+quit
+logout
+# The QUIT command allows you to safely exit the game.
+# Your character will be saved automatically when you quit.
+# Type 'quit' to exit the game.
+
+LOOK
+look
+l
+# The LOOK command allows you to examine your surroundings.
+# Type 'look' to see the current room description.
+# Type 'look <object>' to examine a specific object or person.
+# Type 'look <direction>' to look in a specific direction.
+
+MOVE
+north
+south
+east
+west
+northeast
+northwest
+southeast
+southwest
+up
+down
+n
+s
+e
+w
+ne
+nw
+se
+sw
+u
+d
+# Movement commands allow you to travel around the game world.
+# You can use the full direction name or the abbreviated version.
+# Type 'look <direction>' to see what's in that direction before moving.

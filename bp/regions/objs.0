@@ -1,0 +1,51 @@
+#44
+ticket small number paper~
+a small ostler's ticket~
+A small paper ticket with a number is here.~
+~
+44 0 1
+0 0 0 0
+1 0.000000
+0 0 0 0 0 0 1
+0.000000 0 0 0 0 0 0
+#575
+ticket small paper merchandise~
+a small merchandise ticket~
+A small merchandise ticket has been carelessly left here.~
+~
+67 0 1
+0 0 0 0
+1 0.000000
+0 0 0 0 0 0 1
+0.000000 0 0 0 0 0 0
+#45
+head~
+a head~
+A head is here.~
+~
+45 0 16385
+0 0 0 0
+10 0.000000
+0 0 0 0 0 0 1
+0.000000 0 0 0 0 0 0
+#46
+corpse~
+a corpse~
+A corpse is here.~
+~
+15 0 1
+0 0 0 0
+1000 0.000000
+0 0 0 0 0 0 1
+0.000000 0 0 0 0 0 0
+#195
+statue~
+a remarkably lifelike statue~
+A remarkably lifelike statue looms here.~
+~
+15 0 0
+0 0 0 0
+1000 0.000000
+0 0 0 0 0 0 1
+0.000000 0 0 0 0 0 0
+$~

@@ -1,0 +1,18 @@
+# MySQL Configuration
+mysql_host = "localhost";
+mysql_user = "evilonester";
+mysql_passwd = "fem123";
+
+# Database names (these match the init.sql file)
+engine_db = "shadows";
+player_db = "shadows_pfiles";
+player_log_db = "server_logs";
+world_db = "shadows";
+world_log_db = "server_logs";
+
+# Server Configuration
+server_mode = "build";
+server_port = "4501";
+server_path_play = "/home/evilonester/femud/bp";
+server_path_build = "/home/evilonester/femud/bp";
+server_path_test = "/home/evilonester/femud/bp";

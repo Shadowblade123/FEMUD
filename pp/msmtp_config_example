@@ -1,0 +1,20 @@
+# MSMTP Configuration for FEMUD
+# Place this in ~/.msmtprc
+
+# Default settings
+defaults
+auth           on
+tls            on
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
+logfile        ~/.msmtp.log
+
+# Account configuration
+account        default
+host           mail.privateemail.com
+port           587
+from           staff@foreversendmud.org
+user           staff@foreversendmud.org
+password       femud123
+
+# Set the envelope-from to match the from address
+auth_plain
